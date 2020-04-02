@@ -23,6 +23,7 @@ Welcome to the wiki
 
 -[End-to-End  Deep  Diagnosis  of  X-ray  Images](https://arxiv.org/pdf/2003.08605.pdf)
 
+- [Detecting and Localizing Pneumonia from Chest X-Ray Scans with PyTorch](https://blog.paperspace.com/detecting-and-localizing-pneumonia-from-chest-x-ray-scans-with-pytorch/)
 
 ### Code and Repositories in Pytorch:
 
@@ -57,7 +58,8 @@ Welcome to the wiki
 
 - [Covid19-detection - pytorch](https://github.com/RahilRehan/Covid19-detection)
 
-- Other Datasets:
-    - [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-    - [Dati COVID-19 Italia](https://github.com/pcm-dpc/COVID-19)
+
+### Other Datasets:
+- [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- [Dati COVID-19 Italia](https://github.com/pcm-dpc/COVID-19)
 
