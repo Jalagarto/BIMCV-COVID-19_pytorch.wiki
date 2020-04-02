@@ -50,7 +50,7 @@ Welcome to the wiki
 
     - [CheXpert - paper: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison - 2019](https://arxiv.org/abs/1901.07031)
     - [CheXpert webpage](https://stanfordmlgroup.github.io/competitions/chexpert/)
-    - [Pytorch Pneumonia localization](Pytorch Pneumonia localization)
+    - [Pytorch Pneumonia localization](https://github.com/henrhie/pneumonia-pytorch-localization)
     - [Chest X-ray Disease Diagnosis with Deep Convolutional Neural Networks](https://crherlihy.github.io/project/chestxray/cse6250_final_report.pdf)
 
 - [COVID-19 Detection in X-ray Images with Pytorch](https://mc.ai/covid-19-detection-in-x-ray-images-with-pytorch/)
