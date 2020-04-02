@@ -3,11 +3,12 @@ Welcome to the wiki
 
 ## State of The Art
 
-1. Read papers, take notes, understand
-2. Go to the code
-3. reread papers
-4. Implement some
-5. Compare results
+1. Read papers, understand, take notes
+2. Go to the code - play a bit
+3. re-read papers
+4. Implement some code - train and predict
+5. Compare results - conclusions
+6. Deliver
 
 ### Papers and other info sources:
 
