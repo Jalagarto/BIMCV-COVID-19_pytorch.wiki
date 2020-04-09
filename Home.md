@@ -11,6 +11,7 @@ Welcome to the wiki
 6. Deliver
 
 ### Papers and other info sources:
+-[Retina U-Net: Embarrassingly Simple Exploitation of Segmentation Supervision for Medical Object Detection](https://arxiv.org/pdf/1811.08661.pdf). And [their impressivve github repository using torch:](https://github.com/MIC-DKFZ/medicaldetectiontoolkit)
 
 -[Learning to Recognize Chest-Xray Images Fasterand More Efficiently Based on Multi-KernelDepthwise Convolution](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9000602)
 
